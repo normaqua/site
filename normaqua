@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NormAqua Mussel Farm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>NormAqua</h1>
+    <p>Mussel Farm • İzmir</p>
+  </header>
+  <main>
+    <section>
+      <h2>Hakkımızda</h2>
+      <p>NormAqua, İzmir Homa Dalyanı açıklarında sürdürülebilir uzun hat sistemiyle yetiştirilen taze midyeleri sofranıza ulaştırır.</p>
+    </section>
+    <section>
+      <h2>Galeri</h2>
+      <p>Midye çiftliğimizden görseller buraya gelecek.</p>
+    </section>
+    <section>
+      <h2>İletişim</h2>
+      <p>E-posta: info@normaqua.com</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 NormAqua Mussel Farm</p>
+  </footer>
+</body>
+</html>body { font-family: Arial, sans-serif; background: #f0f8ff; color: #003366; margin: 0; padding: 0; }
+header { background: #003366; color: white; text-align: center; padding: 1rem; }
+main { padding: 2rem; }
+section { margin-bottom: 2rem; }
+footer { background: #003366; color: white; text-align: center; padding: 1rem; }
